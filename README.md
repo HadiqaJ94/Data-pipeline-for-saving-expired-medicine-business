@@ -1,6 +1,4 @@
-# Data-Engineering-Cloud-Infrastructure
 # MédiRelais
-
 **Saving hospital medication before it expires.**
 
 MédiRelais runs a shared stock platform for a group of 12 public hospitals in Île-de-France. It spots medication close to expiry in one hospital pharmacy and moves it to a hospital that will use it in time.
